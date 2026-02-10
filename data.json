@@ -1,0 +1,394 @@
+{
+    "profile": {
+        "name": "Winson",
+        "balance": 34180000.0,
+        "monthly_income": 15000000,
+        "fixed_expenses": 3500000
+    },
+    "goals": [
+        {
+            "name": "Gaming Laptop",
+            "target_amount": 15000000,
+            "saved_amount": 10900000.0,
+            "priority": "High",
+            "deadline": "2026-08-01"
+        }
+    ],
+    "budget_plan": {
+        "analysis": "Your total goal gap of 12,550,000 is pathetic compared to your 22,630,000 cash balance\u2014you essentially already have the money, yet you're still asking for a strategy. I am capping your lifestyle spending at 40% (4,600,000) because your discipline likely leaks like a sieve. Based on your realistic 60% saving capacity of 6,900,000/month, you can bridge this gap in less than 2 months. Stop looking for pats on the back and execute the plan without inflating your lifestyle like an amateur.",
+        "daily_food_limit": 50000,
+        "daily_transport_limit": 20000,
+        "monthly_savings_suggestion": 6900000,
+        "verdict": "REALISTIC"
+    },
+    "history": [
+        {
+            "date": "2026-02-01",
+            "item": "Monthly Salary",
+            "amount": 15000000,
+            "category": "Income",
+            "status": "INCOME",
+            "ai_comment": "Regular Salary"
+        },
+        {
+            "date": "2026-02-02",
+            "item": "Netflix Premium",
+            "amount": 186000,
+            "category": "Subscription",
+            "status": "EXPENSE",
+            "ai_comment": "Recurring payment"
+        },
+        {
+            "date": "2026-02-03",
+            "item": "Starbucks Coffee",
+            "amount": 65000,
+            "category": "Wants",
+            "status": "EXPENSE",
+            "ai_comment": "A bit expensive for daily coffee"
+        },
+        {
+            "date": "2026-02-09",
+            "item": "Cigarettes",
+            "amount": 20000,
+            "status": "EXPENSE",
+            "category": "WANTS",
+            "ai_comment": "This expenditure for 'Cigarettes' is categorized as a 'WANT'. While IDR 20,000 is a relatively small amount compared to your IDR 11,500,000 saving power, consistently reducing 'WANTS' can help you reach your Gaming Laptop goal faster."
+        },
+        {
+            "date": "2026-01-01",
+            "item": "Monthly Salary",
+            "amount": 15000000,
+            "category": "Salary",
+            "status": "INCOME",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-02",
+            "item": "Rent Payment",
+            "amount": 2500000,
+            "category": "Bills",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-02",
+            "item": "Netflix Subscription",
+            "amount": 186000,
+            "category": "Subscription",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-03",
+            "item": "Kopi Kenangan Coffee",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-03",
+            "item": "Padang Rice",
+            "amount": 35000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-04",
+            "item": "Gas Refill",
+            "amount": 50000,
+            "category": "Transport",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-05",
+            "item": "Kopi Kenangan Coffee",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-06",
+            "item": "Monthly Groceries Superindo",
+            "amount": 1200000,
+            "category": "Necessities",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-07",
+            "item": "Kopi Kenangan Coffee",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-08",
+            "item": "Mobile Legends Top-up",
+            "amount": 300000,
+            "category": "Hobby",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-09",
+            "item": "Motorcycle Service",
+            "amount": 150000,
+            "category": "Emergency",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-10",
+            "item": "Cinema + Popcorn",
+            "amount": 150000,
+            "category": "Entertainment",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-10",
+            "item": "Fine Dining",
+            "amount": 400000,
+            "category": "Entertainment",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-11",
+            "item": "Kopi Kenangan Coffee",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-12",
+            "item": "Spotify Family",
+            "amount": 89000,
+            "category": "Subscription",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-13",
+            "item": "Motorcycle Taxi to Campus",
+            "amount": 25000,
+            "category": "Transport",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-14",
+            "item": "Mobile Data",
+            "amount": 100000,
+            "category": "Necessities",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-15",
+            "item": "Kopi Kenangan Coffee",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-15",
+            "item": "Discounted Shoes",
+            "amount": 850000,
+            "category": "Impulse Buy",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-02-09",
+            "item": "Food and Drink",
+            "amount": 20000,
+            "status": "EXPENSE",
+            "category": "NEEDS",
+            "ai_comment": "You have spent IDR 20,000 on 'Food and Drink'. Your remaining saving power for the gaming laptop is IDR 11,480,000. Keep tracking your expenses to reach your goal!"
+        },
+        {
+            "date": "2026-02-09",
+            "item": "Mobile Phone",
+            "amount": 15000000,
+            "status": "EXPENSE",
+            "category": "WANTS",
+            "ai_comment": "Your current saving power is IDR 11,500,000. The IDR 15,000,000 purchase for a Mobile Phone significantly exceeds this amount by IDR 3,500,000. This means you would need additional funds beyond your current savings and it would make reaching your goal of buying a gaming laptop impossible with your current financial capacity."
+        },
+        {
+            "date": "2026-02-09",
+            "item": "Food",
+            "amount": 20000,
+            "status": "EXPENSE",
+            "category": "NEEDS",
+            "ai_comment": "Spending 20,000 IDR on food is a basic necessity and represents only 0.17% of your 11,500,000 IDR saving power. This minimal expenditure will not significantly hinder your progress toward purchasing a gaming laptop."
+        },
+        {
+            "date": "2026-02-09",
+            "item": "Meal",
+            "amount": 10000,
+            "status": "EXPENSE",
+            "category": "NEEDS",
+            "ai_comment": "Spending IDR 10,000 on a necessary meal is very economical. This expense has a negligible impact on your current saving power of IDR 11,500,000, and continuing this level of discipline will allow you to reach your gaming laptop goal quickly."
+        },
+        {
+            "date": "2026-01-01",
+            "item": "Monthly Salary",
+            "amount": 15000000,
+            "category": "Salary",
+            "status": "INCOME",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-02",
+            "item": "Rent Payment",
+            "amount": 2500000,
+            "category": "Bills",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-02",
+            "item": "Netflix Subscription",
+            "amount": 186000,
+            "category": "Subscription",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-03",
+            "item": "Kopi Kenangan",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-03",
+            "item": "Nasi Padang",
+            "amount": 35000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-04",
+            "item": "Gas Refill",
+            "amount": 50000,
+            "category": "Transport",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-05",
+            "item": "Kopi Kenangan",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-06",
+            "item": "Monthly Groceries Superindo",
+            "amount": 1200000,
+            "category": "Needs",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-07",
+            "item": "Kopi Kenangan",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-08",
+            "item": "Mobile Legends Topup",
+            "amount": 300000,
+            "category": "Hobby",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-09",
+            "item": "Motorcycle Service",
+            "amount": 150000,
+            "category": "Emergency",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-10",
+            "item": "Movie + Popcorn",
+            "amount": 150000,
+            "category": "Entertainment",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-10",
+            "item": "Fancy Dinner",
+            "amount": 400000,
+            "category": "Entertainment",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-11",
+            "item": "Kopi Kenangan",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-12",
+            "item": "Spotify Family",
+            "amount": 89000,
+            "category": "Subscription",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-13",
+            "item": "Online Taxi to Campus",
+            "amount": 25000,
+            "category": "Transport",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-14",
+            "item": "Mobile Data Credit",
+            "amount": 100000,
+            "category": "Needs",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-15",
+            "item": "Kopi Kenangan",
+            "amount": 28000,
+            "category": "Food & Beverage",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        },
+        {
+            "date": "2026-01-15",
+            "item": "Discounted Shoes",
+            "amount": 850000,
+            "category": "Impulsive",
+            "status": "EXPENSE",
+            "ai_comment": "Imported via AI"
+        }
+    ]
+}
