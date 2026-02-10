@@ -68,4 +68,5 @@ Leveraging the bleeding-edge **Gemini 3.0 Flash Preview**, T.A.M.A acts as a "St
 3.  **Planner Page:** Click "Payday Simulator" to see the agent auto-allocate funds.
 
 ---
-*Made with ❤️ by [Nama Kamu/Tim Kamu]*
+
+*Made by Winsont
